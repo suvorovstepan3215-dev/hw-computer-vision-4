@@ -1,0 +1,53 @@
+{
+  "Image01": [
+    {
+      "tag": "diagonal",
+      "spec": "data/measure-specs/Image01-diagonal.json",
+      "truth": 0.4883646178829911
+    },
+    {
+      "tag": "edge_12sq",
+      "spec": "data/measure-specs/Image01-edge_12sq.json",
+      "truth": 0.36
+    },
+    {
+      "tag": "edge_6sq",
+      "spec": "data/measure-specs/Image01-edge_6sq.json",
+      "truth": 0.18
+    }
+  ],
+  "Image06": [
+    {
+      "tag": "diagonal",
+      "spec": "data/measure-specs/Image06-diagonal.json",
+      "truth": 0.4883646178829911
+    },
+    {
+      "tag": "edge_12sq",
+      "spec": "data/measure-specs/Image06-edge_12sq.json",
+      "truth": 0.36
+    },
+    {
+      "tag": "edge_6sq",
+      "spec": "data/measure-specs/Image06-edge_6sq.json",
+      "truth": 0.18
+    }
+  ],
+  "measurement-frame": [
+    {
+      "tag": "diagonal",
+      "spec": "data/measure-specs/measurement-frame-diagonal.json",
+      "truth": 0.4883646178829911
+    },
+    {
+      "tag": "edge_12sq",
+      "spec": "data/measure-specs/measurement-frame-edge_12sq.json",
+      "truth": 0.36
+    },
+    {
+      "tag": "edge_6sq",
+      "spec": "data/measure-specs/measurement-frame-edge_6sq.json",
+      "truth": 0.18
+    }
+  ]
+}
